@@ -1,1 +1,3 @@
-Welcome to the fastai-studygroup-brisbane wiki!
+The Fast.ai Brisbane 2019 Study Group.
+
+**[Schedule](Schedule)**
