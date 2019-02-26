@@ -1,3 +1,4 @@
+The group will run at 12:30pm-2pm UTC+10 on the dates below.
 
 ## Schedule
 
