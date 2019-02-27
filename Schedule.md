@@ -4,7 +4,7 @@ The group will run at 12:30pm-2pm UTC+10 on the dates below.
 
 | Week   | Date       | Content                      |
 |--------|------------|------------------------------|
-| (Optional) Week 0 | 2019-03-07 | Remote collaborative set up session - dial-in https://bluejeans.com/907124461 |
+| (Optional) Week 0 | 2019-03-07 | Remote collaborative set up session. Dial-in: https://bluejeans.com/907124461 |
 | Week 1 | 2019-03-14 | [1 - Image classification](https://course.fast.ai/videos?lesson=1)    |
 | Week 2 | 2019-03-21 | [2 - Production; SGD from scratch](https://course.fast.ai/videos?lesson=2) |
 | Week 3 | 2019-03-28 | [3 - Multi-label; Segmentation](https://course.fast.ai/videos?lesson=3) |
