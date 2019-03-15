@@ -50,8 +50,8 @@ For an overview of the topics that are covered in the course, see: [Practical D
 Joining Instructions
 ====================
 
-- Join the **fastai-brisbane Slack Community** via this [Slack Invite](https://join.slack.com/t/fastai-brisbane/shared_invite/enQtNTYxODk2NjE0ODY3LWQ1NGNhN2YwNTAwYmE5NzYwMGU1MjliZjI5ZTgyYTQ5NzYwM2FiZTNjYTI3NTg0MTZhNTg3YWQxNjExNTNkMDc) (link expires end of March 2019).  Contact Matt Callanan on meetup.com for details after that time.
--   Join the **#deep-learning-part1** Slack Channel**
+- Join the **fastai-brisbane Slack Community** via this [Slack Invite](https://join.slack.com/t/fastai-brisbane/shared_invite/enQtNTYxODk2NjE0ODY3LWQ1NGNhN2YwNTAwYmE5NzYwMGU1MjliZjI5ZTgyYTQ5NzYwM2FiZTNjYTI3NTg0MTZhNTg3YWQxNjExNTNkMDc) (link expires end of March 2019).  Post on the https://forums.fast.ai/t/study-group-running-in-brisbane-and-online-march-2019-thursdays-12-30pm-utc-10/41024 thread for details after that time.
+-   Join the **#deep-learning-part1** Slack Channel
     -   Notes, tips, help, etc. will be discussed on this channel
 -   Read [fast.ai](http://fast.ai/) [Getting Started](https://course.fast.ai/#getting-started)
 
